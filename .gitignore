@@ -1,0 +1,44 @@
+# === Materiales privados de bootcamps y archivos internos de tutoría (no subir a repos públicos) ===
+docs/
+AGENTS.md
+PLAN_DE_TRABAJO.md
+PROGRESO.md
+
+# === Maven / Java ===
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+*.jfr
+
+# === IDEs & Editores ===
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.vscode/
+!.vscode/extensions.json
+.classpath
+.project
+.settings/
+
+# === Entorno y Secretos ===
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# === Sistema Operativo ===
+.DS_Store
+Thumbs.db
+*~
