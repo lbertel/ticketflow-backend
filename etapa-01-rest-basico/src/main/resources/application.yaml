@@ -1,0 +1,11 @@
+server:
+  shutdown: graceful
+
+spring:
+  mvc:
+    apiversion:
+      enabled: true
+      use:
+        header: API-Version
+      supported: 1.0
+      default: 1.0
