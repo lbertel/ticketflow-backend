@@ -1,4 +1,4 @@
-package com.ticketflow.ticketflow_api;
+package com.ticketflow.api;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

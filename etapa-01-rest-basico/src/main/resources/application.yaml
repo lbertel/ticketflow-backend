@@ -4,8 +4,7 @@ server:
 spring:
   mvc:
     apiversion:
-      enabled: true
       use:
         header: API-Version
-      supported: 1.0
-      default: 1.0
+      supported: "1.0"
+      default: "1.0"
